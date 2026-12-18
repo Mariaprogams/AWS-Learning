@@ -2,7 +2,7 @@
 
 ## What is Cloud Computing?
 
-Cloud computing is the delivery of computing services over the internet instead of relying entirely on your own physical computer or server.
+Cloud computing is the delivery of computing services over the internet instead of relying entirely on your own physical computer or server. 
 
 These services can include:
 - Servers
@@ -14,7 +14,7 @@ These services can include:
 
 ## What is AWS?
 
-Amazon Web Services (AWS) is a cloud computing platform that provides businesses and individuals with access to computing resources over the internet.
+Amazon Web Services (AWS) is a cloud computing platform that provides businesses and individuals with access to computing resources over the internet with pay as you go pricing.
 
 ## Three Main Cloud Service Models
 
